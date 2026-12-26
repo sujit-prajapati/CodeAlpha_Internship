@@ -1,0 +1,948 @@
+{
+  "generated_at": "2026-12-26T10:10:45.222916+00:00",
+  "reference_year": 2026,
+  "random_state": 42,
+  "test_size": 0.2,
+  "cv_splits": 5,
+  "cv_repeats": 3,
+  "car_name_strategy": "infrequent_ohe",
+  "min_frequency": 3,
+  "add_model_family": true,
+  "selection_criterion": "0.6 * RepeatedCV_5x3_R2_mean + 0.4 * Test_R2 (tie-break: lower Test RMSE)",
+  "scenarios": {
+    "with_present_price": {
+      "scenario_key": "with_present_price",
+      "scenario_label": "With Present_Price",
+      "include_present_price": true,
+      "train_size": 239,
+      "test_size": 60,
+      "feature_columns": [
+        "Car_Name",
+        "Year",
+        "Present_Price",
+        "Driven_kms",
+        "Fuel_Type",
+        "Selling_type",
+        "Transmission",
+        "Owner"
+      ],
+      "best_model_name": "Extra Trees Regressor",
+      "best_model_metrics": {
+        "model": "Extra Trees Regressor",
+        "scenario": "with_present_price",
+        "scenario_label": "With Present_Price",
+        "train_r2": 0.9976,
+        "train_rmse": 0.2409,
+        "cv_r2_mean": 0.8646,
+        "cv_r2_std": 0.1277,
+        "cv_rmse_mean": 1.6893,
+        "cv_rmse_std": 1.0121,
+        "cv_mae_mean": 0.7073,
+        "cv_r2_folds": [
+          0.8683,
+          0.7045,
+          0.9834,
+          0.9636,
+          0.9438,
+          0.8806,
+          0.7191,
+          0.9226,
+          0.7998,
+          0.9658,
+          0.5014,
+          0.9319,
+          0.9369,
+          0.9477,
+          0.8989
+        ],
+        "test_mae": 0.8451,
+        "test_mse": 3.1843,
+        "test_rmse": 1.7845,
+        "test_r2": 0.8765,
+        "overfit_gap": 0.1211,
+        "selection_score": 0.8693,
+        "best_params": {
+          "n_estimators": 150,
+          "min_samples_split": 4,
+          "min_samples_leaf": 1,
+          "max_features": 0.8,
+          "max_depth": 14
+        },
+        "scaler": "none"
+      },
+      "results": [
+        {
+          "model": "Extra Trees Regressor",
+          "scenario": "with_present_price",
+          "scenario_label": "With Present_Price",
+          "train_r2": 0.9976,
+          "train_rmse": 0.2409,
+          "cv_r2_mean": 0.8646,
+          "cv_r2_std": 0.1277,
+          "cv_rmse_mean": 1.6893,
+          "cv_rmse_std": 1.0121,
+          "cv_mae_mean": 0.7073,
+          "cv_r2_folds": [
+            0.8683,
+            0.7045,
+            0.9834,
+            0.9636,
+            0.9438,
+            0.8806,
+            0.7191,
+            0.9226,
+            0.7998,
+            0.9658,
+            0.5014,
+            0.9319,
+            0.9369,
+            0.9477,
+            0.8989
+          ],
+          "test_mae": 0.8451,
+          "test_mse": 3.1843,
+          "test_rmse": 1.7845,
+          "test_r2": 0.8765,
+          "overfit_gap": 0.1211,
+          "selection_score": 0.8693,
+          "best_params": {
+            "n_estimators": 150,
+            "min_samples_split": 4,
+            "min_samples_leaf": 1,
+            "max_features": 0.8,
+            "max_depth": 14
+          },
+          "scaler": "none"
+        },
+        {
+          "model": "Ridge Regression",
+          "scenario": "with_present_price",
+          "scenario_label": "With Present_Price",
+          "train_r2": 0.925,
+          "train_rmse": 1.3558,
+          "cv_r2_mean": 0.8881,
+          "cv_r2_std": 0.023,
+          "cv_rmse_mean": 1.608,
+          "cv_rmse_std": 0.2678,
+          "cv_mae_mean": 1.0505,
+          "cv_r2_folds": [
+            0.8598,
+            0.901,
+            0.9345,
+            0.901,
+            0.8784,
+            0.8865,
+            0.9145,
+            0.8659,
+            0.8588,
+            0.9138,
+            0.8803,
+            0.9093,
+            0.8706,
+            0.8915,
+            0.8561
+          ],
+          "test_mae": 1.3938,
+          "test_mse": 5.7444,
+          "test_rmse": 2.3968,
+          "test_r2": 0.7771,
+          "overfit_gap": 0.1479,
+          "selection_score": 0.8437,
+          "best_params": {
+            "alpha": 10.0
+          },
+          "scaler": "standard"
+        },
+        {
+          "model": "Decision Tree Regressor",
+          "scenario": "with_present_price",
+          "scenario_label": "With Present_Price",
+          "train_r2": 0.9994,
+          "train_rmse": 0.1223,
+          "cv_r2_mean": 0.8881,
+          "cv_r2_std": 0.1163,
+          "cv_rmse_mean": 1.5505,
+          "cv_rmse_std": 0.9471,
+          "cv_mae_mean": 0.7327,
+          "cv_r2_folds": [
+            0.9097,
+            0.7833,
+            0.9487,
+            0.9378,
+            0.9735,
+            0.9467,
+            0.7318,
+            0.8903,
+            0.9459,
+            0.9626,
+            0.5289,
+            0.962,
+            0.9334,
+            0.9526,
+            0.9141
+          ],
+          "test_mae": 1.2628,
+          "test_mse": 8.7567,
+          "test_rmse": 2.9592,
+          "test_r2": 0.6602,
+          "overfit_gap": 0.3392,
+          "selection_score": 0.7969,
+          "best_params": {
+            "max_depth": 10,
+            "min_samples_leaf": 1,
+            "min_samples_split": 2
+          },
+          "scaler": "none"
+        },
+        {
+          "model": "Linear Regression",
+          "scenario": "with_present_price",
+          "scenario_label": "With Present_Price",
+          "train_r2": 0.9495,
+          "train_rmse": 1.1119,
+          "cv_r2_mean": 0.8057,
+          "cv_r2_std": 0.1548,
+          "cv_rmse_mean": 2.0829,
+          "cv_rmse_std": 1.0712,
+          "cv_mae_mean": 1.1467,
+          "cv_r2_folds": [
+            0.8501,
+            0.6987,
+            0.9425,
+            0.8858,
+            0.8498,
+            0.84,
+            0.4523,
+            0.8296,
+            0.863,
+            0.9113,
+            0.4218,
+            0.9227,
+            0.9193,
+            0.8604,
+            0.8391
+          ],
+          "test_mae": 1.4852,
+          "test_mse": 7.2233,
+          "test_rmse": 2.6876,
+          "test_r2": 0.7197,
+          "overfit_gap": 0.2298,
+          "selection_score": 0.7713,
+          "best_params": {},
+          "scaler": "standard"
+        },
+        {
+          "model": "Gradient Boosting Regressor",
+          "scenario": "with_present_price",
+          "scenario_label": "With Present_Price",
+          "train_r2": 0.9944,
+          "train_rmse": 0.3712,
+          "cv_r2_mean": 0.9079,
+          "cv_r2_std": 0.0783,
+          "cv_rmse_mean": 1.4365,
+          "cv_rmse_std": 0.8106,
+          "cv_mae_mean": 0.6279,
+          "cv_r2_folds": [
+            0.9602,
+            0.7855,
+            0.9549,
+            0.9513,
+            0.9401,
+            0.9809,
+            0.768,
+            0.8891,
+            0.9367,
+            0.9555,
+            0.7204,
+            0.9498,
+            0.9272,
+            0.9453,
+            0.9543
+          ],
+          "test_mae": 1.3533,
+          "test_mse": 11.4795,
+          "test_rmse": 3.3881,
+          "test_r2": 0.5546,
+          "overfit_gap": 0.4398,
+          "selection_score": 0.7666,
+          "best_params": {
+            "subsample": 0.7,
+            "n_estimators": 200,
+            "min_samples_leaf": 4,
+            "max_depth": 4,
+            "learning_rate": 0.08
+          },
+          "scaler": "none"
+        },
+        {
+          "model": "Random Forest Regressor",
+          "scenario": "with_present_price",
+          "scenario_label": "With Present_Price",
+          "train_r2": 0.9802,
+          "train_rmse": 0.6972,
+          "cv_r2_mean": 0.8917,
+          "cv_r2_std": 0.0902,
+          "cv_rmse_mean": 1.5351,
+          "cv_rmse_std": 0.8585,
+          "cv_mae_mean": 0.7008,
+          "cv_r2_folds": [
+            0.9381,
+            0.7795,
+            0.974,
+            0.8504,
+            0.9554,
+            0.9717,
+            0.7536,
+            0.8309,
+            0.9149,
+            0.9579,
+            0.6731,
+            0.9704,
+            0.9114,
+            0.9545,
+            0.9403
+          ],
+          "test_mae": 1.3607,
+          "test_mse": 11.1801,
+          "test_rmse": 3.3437,
+          "test_r2": 0.5662,
+          "overfit_gap": 0.414,
+          "selection_score": 0.7615,
+          "best_params": {
+            "n_estimators": 150,
+            "min_samples_split": 4,
+            "min_samples_leaf": 1,
+            "max_features": 0.8,
+            "max_depth": 12
+          },
+          "scaler": "none"
+        }
+      ],
+      "feature_importance": {
+        "permutation": [
+          {
+            "feature": "Present_Price",
+            "importance_mean": 0.4635,
+            "importance_std": 0.0988
+          },
+          {
+            "feature": "Year",
+            "importance_mean": 0.2025,
+            "importance_std": 0.0643
+          },
+          {
+            "feature": "Selling_type",
+            "importance_mean": 0.1965,
+            "importance_std": 0.0515
+          },
+          {
+            "feature": "Car_Name",
+            "importance_mean": 0.1219,
+            "importance_std": 0.0201
+          },
+          {
+            "feature": "Fuel_Type",
+            "importance_mean": 0.1042,
+            "importance_std": 0.0245
+          },
+          {
+            "feature": "Transmission",
+            "importance_mean": 0.035,
+            "importance_std": 0.0139
+          },
+          {
+            "feature": "Driven_kms",
+            "importance_mean": 0.0268,
+            "importance_std": 0.0126
+          },
+          {
+            "feature": "Owner",
+            "importance_mean": 0.0,
+            "importance_std": 0.0
+          }
+        ],
+        "native_top": [
+          {
+            "feature": "Present Price",
+            "importance": 0.356
+          },
+          {
+            "feature": "Selling type Dealer",
+            "importance": 0.203
+          },
+          {
+            "feature": "Car Age",
+            "importance": 0.071
+          },
+          {
+            "feature": "Model Family land",
+            "importance": 0.0586
+          },
+          {
+            "feature": "Selling type Individual",
+            "importance": 0.0524
+          },
+          {
+            "feature": "Model Family fortuner",
+            "importance": 0.0522
+          },
+          {
+            "feature": "Car Name fortuner",
+            "importance": 0.046
+          },
+          {
+            "feature": "Transmission Manual",
+            "importance": 0.02
+          },
+          {
+            "feature": "Driven kms",
+            "importance": 0.0183
+          },
+          {
+            "feature": "Transmission Automatic",
+            "importance": 0.0182
+          },
+          {
+            "feature": "Fuel Type Diesel",
+            "importance": 0.0157
+          },
+          {
+            "feature": "Fuel Type Petrol",
+            "importance": 0.0146
+          },
+          {
+            "feature": "Model Family innova",
+            "importance": 0.0123
+          },
+          {
+            "feature": "Car Name innova",
+            "importance": 0.012
+          },
+          {
+            "feature": "Car Name corolla altis",
+            "importance": 0.0094
+          }
+        ]
+      }
+    },
+    "without_present_price": {
+      "scenario_key": "without_present_price",
+      "scenario_label": "Without Present_Price",
+      "include_present_price": false,
+      "train_size": 239,
+      "test_size": 60,
+      "feature_columns": [
+        "Car_Name",
+        "Year",
+        "Driven_kms",
+        "Fuel_Type",
+        "Selling_type",
+        "Transmission",
+        "Owner"
+      ],
+      "best_model_name": "Gradient Boosting Regressor",
+      "best_model_metrics": {
+        "model": "Gradient Boosting Regressor",
+        "scenario": "without_present_price",
+        "scenario_label": "Without Present_Price",
+        "train_r2": 0.9691,
+        "train_rmse": 0.8696,
+        "cv_r2_mean": 0.8011,
+        "cv_r2_std": 0.213,
+        "cv_rmse_mean": 2.0528,
+        "cv_rmse_std": 1.3832,
+        "cv_mae_mean": 1.0622,
+        "cv_r2_folds": [
+          0.9056,
+          0.4507,
+          0.9452,
+          0.8969,
+          0.9307,
+          0.826,
+          0.4104,
+          0.9072,
+          0.908,
+          0.9361,
+          0.2901,
+          0.9254,
+          0.9057,
+          0.9281,
+          0.8509
+        ],
+        "test_mae": 0.9428,
+        "test_mse": 2.9409,
+        "test_rmse": 1.7149,
+        "test_r2": 0.8859,
+        "overfit_gap": 0.0832,
+        "selection_score": 0.835,
+        "best_params": {
+          "subsample": 0.85,
+          "n_estimators": 150,
+          "min_samples_leaf": 1,
+          "max_depth": 2,
+          "learning_rate": 0.08
+        },
+        "scaler": "none"
+      },
+      "results": [
+        {
+          "model": "Gradient Boosting Regressor",
+          "scenario": "without_present_price",
+          "scenario_label": "Without Present_Price",
+          "train_r2": 0.9691,
+          "train_rmse": 0.8696,
+          "cv_r2_mean": 0.8011,
+          "cv_r2_std": 0.213,
+          "cv_rmse_mean": 2.0528,
+          "cv_rmse_std": 1.3832,
+          "cv_mae_mean": 1.0622,
+          "cv_r2_folds": [
+            0.9056,
+            0.4507,
+            0.9452,
+            0.8969,
+            0.9307,
+            0.826,
+            0.4104,
+            0.9072,
+            0.908,
+            0.9361,
+            0.2901,
+            0.9254,
+            0.9057,
+            0.9281,
+            0.8509
+          ],
+          "test_mae": 0.9428,
+          "test_mse": 2.9409,
+          "test_rmse": 1.7149,
+          "test_r2": 0.8859,
+          "overfit_gap": 0.0832,
+          "selection_score": 0.835,
+          "best_params": {
+            "subsample": 0.85,
+            "n_estimators": 150,
+            "min_samples_leaf": 1,
+            "max_depth": 2,
+            "learning_rate": 0.08
+          },
+          "scaler": "none"
+        },
+        {
+          "model": "Random Forest Regressor",
+          "scenario": "without_present_price",
+          "scenario_label": "Without Present_Price",
+          "train_r2": 0.9676,
+          "train_rmse": 0.891,
+          "cv_r2_mean": 0.7887,
+          "cv_r2_std": 0.2097,
+          "cv_rmse_mean": 2.1341,
+          "cv_rmse_std": 1.3696,
+          "cv_mae_mean": 0.9595,
+          "cv_r2_folds": [
+            0.8385,
+            0.4268,
+            0.9691,
+            0.8933,
+            0.8966,
+            0.8948,
+            0.4529,
+            0.8999,
+            0.8071,
+            0.932,
+            0.2707,
+            0.8571,
+            0.872,
+            0.9569,
+            0.8634
+          ],
+          "test_mae": 0.9767,
+          "test_mse": 3.9963,
+          "test_rmse": 1.9991,
+          "test_r2": 0.8449,
+          "overfit_gap": 0.1227,
+          "selection_score": 0.8112,
+          "best_params": {
+            "n_estimators": 500,
+            "min_samples_split": 2,
+            "min_samples_leaf": 1,
+            "max_features": 0.8,
+            "max_depth": null
+          },
+          "scaler": "none"
+        },
+        {
+          "model": "Extra Trees Regressor",
+          "scenario": "without_present_price",
+          "scenario_label": "Without Present_Price",
+          "train_r2": 0.9979,
+          "train_rmse": 0.2293,
+          "cv_r2_mean": 0.7365,
+          "cv_r2_std": 0.2287,
+          "cv_rmse_mean": 2.3514,
+          "cv_rmse_std": 1.3682,
+          "cv_mae_mean": 0.93,
+          "cv_r2_folds": [
+            0.7085,
+            0.478,
+            0.9769,
+            0.9138,
+            0.8777,
+            0.6725,
+            0.4399,
+            0.8331,
+            0.6355,
+            0.9277,
+            0.1337,
+            0.8865,
+            0.9138,
+            0.9401,
+            0.7104
+          ],
+          "test_mae": 0.86,
+          "test_mse": 2.7059,
+          "test_rmse": 1.645,
+          "test_r2": 0.895,
+          "overfit_gap": 0.1029,
+          "selection_score": 0.7999,
+          "best_params": {
+            "n_estimators": 500,
+            "min_samples_split": 2,
+            "min_samples_leaf": 1,
+            "max_features": 0.8,
+            "max_depth": null
+          },
+          "scaler": "none"
+        },
+        {
+          "model": "Ridge Regression",
+          "scenario": "without_present_price",
+          "scenario_label": "Without Present_Price",
+          "train_r2": 0.857,
+          "train_rmse": 1.8723,
+          "cv_r2_mean": 0.7115,
+          "cv_r2_std": 0.1882,
+          "cv_rmse_mean": 2.5884,
+          "cv_rmse_std": 1.1908,
+          "cv_mae_mean": 1.5412,
+          "cv_r2_folds": [
+            0.7739,
+            0.4087,
+            0.8656,
+            0.8042,
+            0.8001,
+            0.753,
+            0.4026,
+            0.7997,
+            0.7583,
+            0.8463,
+            0.2322,
+            0.8217,
+            0.7777,
+            0.8532,
+            0.7747
+          ],
+          "test_mae": 1.3978,
+          "test_mse": 5.4676,
+          "test_rmse": 2.3383,
+          "test_r2": 0.7879,
+          "overfit_gap": 0.0691,
+          "selection_score": 0.742,
+          "best_params": {
+            "alpha": 1.0
+          },
+          "scaler": "standard"
+        },
+        {
+          "model": "Decision Tree Regressor",
+          "scenario": "without_present_price",
+          "scenario_label": "Without Present_Price",
+          "train_r2": 0.9796,
+          "train_rmse": 0.7077,
+          "cv_r2_mean": 0.6754,
+          "cv_r2_std": 0.2405,
+          "cv_rmse_mean": 2.6496,
+          "cv_rmse_std": 1.3079,
+          "cv_mae_mean": 1.1207,
+          "cv_r2_folds": [
+            0.6522,
+            0.4982,
+            0.9515,
+            0.8766,
+            0.9086,
+            0.7862,
+            0.4024,
+            0.8057,
+            0.2847,
+            0.9229,
+            0.119,
+            0.6437,
+            0.7859,
+            0.8303,
+            0.6628
+          ],
+          "test_mae": 1.2072,
+          "test_mse": 5.6126,
+          "test_rmse": 2.3691,
+          "test_r2": 0.7822,
+          "overfit_gap": 0.1974,
+          "selection_score": 0.7181,
+          "best_params": {
+            "max_depth": null,
+            "min_samples_leaf": 1,
+            "min_samples_split": 5
+          },
+          "scaler": "none"
+        },
+        {
+          "model": "Linear Regression",
+          "scenario": "without_present_price",
+          "scenario_label": "Without Present_Price",
+          "train_r2": 0.908,
+          "train_rmse": 1.5017,
+          "cv_r2_mean": 0.688,
+          "cv_r2_std": 0.2011,
+          "cv_rmse_mean": 2.6672,
+          "cv_rmse_std": 1.2133,
+          "cv_mae_mean": 1.5466,
+          "cv_r2_folds": [
+            0.7495,
+            0.3989,
+            0.8711,
+            0.77,
+            0.7521,
+            0.5982,
+            0.3765,
+            0.771,
+            0.7753,
+            0.8749,
+            0.1861,
+            0.8629,
+            0.763,
+            0.8662,
+            0.7043
+          ],
+          "test_mae": 1.3807,
+          "test_mse": 6.2418,
+          "test_rmse": 2.4984,
+          "test_r2": 0.7578,
+          "overfit_gap": 0.1502,
+          "selection_score": 0.7159,
+          "best_params": {},
+          "scaler": "standard"
+        }
+      ],
+      "feature_importance": {
+        "permutation": [
+          {
+            "feature": "Car_Name",
+            "importance_mean": 0.3914,
+            "importance_std": 0.0708
+          },
+          {
+            "feature": "Fuel_Type",
+            "importance_mean": 0.3329,
+            "importance_std": 0.061
+          },
+          {
+            "feature": "Selling_type",
+            "importance_mean": 0.2082,
+            "importance_std": 0.0395
+          },
+          {
+            "feature": "Year",
+            "importance_mean": 0.1762,
+            "importance_std": 0.0465
+          },
+          {
+            "feature": "Transmission",
+            "importance_mean": 0.1472,
+            "importance_std": 0.0326
+          },
+          {
+            "feature": "Driven_kms",
+            "importance_mean": 0.0143,
+            "importance_std": 0.0114
+          },
+          {
+            "feature": "Owner",
+            "importance_mean": 0.0,
+            "importance_std": 0.0
+          }
+        ],
+        "native_top": [
+          {
+            "feature": "Fuel Type Diesel",
+            "importance": 0.1726
+          },
+          {
+            "feature": "Model Family land",
+            "importance": 0.1598
+          },
+          {
+            "feature": "Selling type Dealer",
+            "importance": 0.1298
+          },
+          {
+            "feature": "Transmission Automatic",
+            "importance": 0.0925
+          },
+          {
+            "feature": "Car Age",
+            "importance": 0.0751
+          },
+          {
+            "feature": "Selling type Individual",
+            "importance": 0.0631
+          },
+          {
+            "feature": "Transmission Manual",
+            "importance": 0.0551
+          },
+          {
+            "feature": "Car Name fortuner",
+            "importance": 0.0494
+          },
+          {
+            "feature": "Car Name corolla altis",
+            "importance": 0.0347
+          },
+          {
+            "feature": "Model Family innova",
+            "importance": 0.0249
+          },
+          {
+            "feature": "Model Family fortuner",
+            "importance": 0.0244
+          },
+          {
+            "feature": "Car Name innova",
+            "importance": 0.0237
+          },
+          {
+            "feature": "Driven kms",
+            "importance": 0.0219
+          },
+          {
+            "feature": "Fuel Type Petrol",
+            "importance": 0.0168
+          },
+          {
+            "feature": "Model Family city",
+            "importance": 0.0106
+          }
+        ]
+      }
+    }
+  },
+  "encoding_ablation": [
+    {
+      "scenario": "With Present_Price",
+      "include_present_price": true,
+      "car_name_strategy": "ohe",
+      "add_model_family": false,
+      "cv_r2_mean": 0.8963,
+      "cv_r2_std": 0.1025,
+      "cv_rmse_mean": 1.5175
+    },
+    {
+      "scenario": "With Present_Price",
+      "include_present_price": true,
+      "car_name_strategy": "ohe",
+      "add_model_family": true,
+      "cv_r2_mean": 0.8946,
+      "cv_r2_std": 0.1095,
+      "cv_rmse_mean": 1.5257
+    },
+    {
+      "scenario": "With Present_Price",
+      "include_present_price": true,
+      "car_name_strategy": "infrequent_ohe",
+      "add_model_family": false,
+      "cv_r2_mean": 0.8818,
+      "cv_r2_std": 0.1094,
+      "cv_rmse_mean": 1.6085
+    },
+    {
+      "scenario": "With Present_Price",
+      "include_present_price": true,
+      "car_name_strategy": "infrequent_ohe",
+      "add_model_family": true,
+      "cv_r2_mean": 0.8825,
+      "cv_r2_std": 0.1122,
+      "cv_rmse_mean": 1.5961
+    },
+    {
+      "scenario": "With Present_Price",
+      "include_present_price": true,
+      "car_name_strategy": "target",
+      "add_model_family": false,
+      "cv_r2_mean": 0.9043,
+      "cv_r2_std": 0.0898,
+      "cv_rmse_mean": 1.4739
+    },
+    {
+      "scenario": "With Present_Price",
+      "include_present_price": true,
+      "car_name_strategy": "target",
+      "add_model_family": true,
+      "cv_r2_mean": 0.9,
+      "cv_r2_std": 0.1094,
+      "cv_rmse_mean": 1.4829
+    },
+    {
+      "scenario": "Without Present_Price",
+      "include_present_price": false,
+      "car_name_strategy": "ohe",
+      "add_model_family": false,
+      "cv_r2_mean": 0.767,
+      "cv_r2_std": 0.1869,
+      "cv_rmse_mean": 2.3068
+    },
+    {
+      "scenario": "Without Present_Price",
+      "include_present_price": false,
+      "car_name_strategy": "ohe",
+      "add_model_family": true,
+      "cv_r2_mean": 0.7726,
+      "cv_r2_std": 0.1842,
+      "cv_rmse_mean": 2.2763
+    },
+    {
+      "scenario": "Without Present_Price",
+      "include_present_price": false,
+      "car_name_strategy": "infrequent_ohe",
+      "add_model_family": false,
+      "cv_r2_mean": 0.427,
+      "cv_r2_std": 0.3077,
+      "cv_rmse_mean": 3.5718
+    },
+    {
+      "scenario": "Without Present_Price",
+      "include_present_price": false,
+      "car_name_strategy": "infrequent_ohe",
+      "add_model_family": true,
+      "cv_r2_mean": 0.7534,
+      "cv_r2_std": 0.1847,
+      "cv_rmse_mean": 2.3605
+    },
+    {
+      "scenario": "Without Present_Price",
+      "include_present_price": false,
+      "car_name_strategy": "target",
+      "add_model_family": false,
+      "cv_r2_mean": 0.7827,
+      "cv_r2_std": 0.1743,
+      "cv_rmse_mean": 2.2625
+    },
+    {
+      "scenario": "Without Present_Price",
+      "include_present_price": false,
+      "car_name_strategy": "target",
+      "add_model_family": true,
+      "cv_r2_mean": 0.8282,
+      "cv_r2_std": 0.1883,
+      "cv_rmse_mean": 1.9569
+    }
+  ]
+}
